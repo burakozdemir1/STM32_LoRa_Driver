@@ -1,0 +1,9 @@
+../Core/Src/main.c:78:6:printMessage	112	static
+../Core/Src/main.c:91:13:App_LoraInit	64	static
+../Core/Src/main.c:109:13:App_LoraSendOnce	16	static
+../Core/Src/main.c:121:5:main	8	static
+../Core/Src/main.c:171:6:SystemClock_Config	112	static
+../Core/Src/main.c:215:13:MX_USART1_UART_Init	8	static
+../Core/Src/main.c:250:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:285:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:326:6:Error_Handler	8	static,ignoring_inline_asm

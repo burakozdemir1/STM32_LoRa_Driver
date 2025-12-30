@@ -1,0 +1,15 @@
+../Core/Src/lora_e32.c:24:20:pin_write	1
+../Core/Src/lora_e32.c:29:29:pin_read	1
+../Core/Src/lora_e32.c:35:13:uart_flush_rx	2
+../Core/Src/lora_e32.c:47:26:wait_aux_high	3
+../Core/Src/lora_e32.c:57:16:saw_aux_low_within	3
+../Core/Src/lora_e32.c:69:13:cfg_from_raw	3
+../Core/Src/lora_e32.c:91:13:cfg_to_raw	1
+../Core/Src/lora_e32.c:102:6:lora_e32_attach	1
+../Core/Src/lora_e32.c:114:13:lora_e32_mode_str	7
+../Core/Src/lora_e32.c:126:19:lora_e32_set_mode	13
+../Core/Src/lora_e32.c:161:19:lora_e32_read_config	10
+../Core/Src/lora_e32.c:188:19:lora_e32_write_config	14
+../Core/Src/lora_e32.c:230:19:lora_e32_init_low_power	10
+../Core/Src/lora_e32.c:258:19:lora_e32_send	15
+../Core/Src/lora_e32.c:289:19:lora_e32_send_then_sleep	4
